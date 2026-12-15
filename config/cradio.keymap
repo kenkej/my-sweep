@@ -214,7 +214,7 @@
       label = "MOUSE";
       bindings = <
         &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &msc SCRL_UP    &to L0      &to L6     &kp U     &kp I     &kp O    &kp LBKT
-        &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &msc SCRL_DOWN  &kp G      &kp RBKT  &kp LCTRL &kp LCMD  &kp LALT &kp RET
+        &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &msc SCRL_DOWN  &kp G      &kp RBKT  &kp LCTRL &kp LCMD  &kp LALT &mo L7
         &kp Z          &kp X          &kp C           &kp V           &kp B      &kp N     &kp M     &kp COMMA &kp DOT  &kp LSHFT
                                                       &kp BSPC        &kp LSHFT  &kp SPACE &to L0
       >;
